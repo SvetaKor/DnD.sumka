@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="classes">
+        <item>Варвар</item><item>Бард</item><item>Жрец</item><item>Друид</item>
+        <item>Воин</item><item>Монах</item><item>Паладин</item><item>Следопыт</item>
+        <item>Плут</item><item>Чародей</item><item>Колдун</item><item>Волшебник</item>
+        <item>Изобретатель</item>
+    </string-array>
+    <string-array name="races">
+        <item>Дварф</item><item>Эльф</item><item>Полурослик</item><item>Человек</item>
+        <item>Драконорожденный</item><item>Гном</item><item>Полуэльф</item><item>Полуорк</item>
+        <item>Тифлинг</item>
+    </string-array>
+    <string-array name="backgrounds">
+        <item>Аристократ</item><item>Преступник</item><item>Народный герой</item>
+        <item>Мудрец</item><item>Солдат</item><item>Чужеземец</item><item>Послушник</item>
+        <item>Моряк</item><item>Пират</item><item>Беспризорник</item><item>Шарлатан</item>
+        <item>Гильдейский ремесленник</item><item>Отшельник</item>
+    </string-array>
+    <string-array name="alignments">
+        <item>Законопослушный добрый</item><item>Нейтральный добрый</item><item>Хаотичный добрый</item>
+        <item>Законопослушный нейтральный</item><item>Нейтральный</item><item>Хаотичный нейтральный</item>
+        <item>Законопослушный злой</item><item>Нейтральный злой</item><item>Хаотичный злой</item>
+    </string-array>
+</resources>

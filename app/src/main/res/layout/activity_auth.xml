@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Экран аутентификации: вход и регистрация пользователя -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="24dp"
+    android:background="@color/background">
+
+    <!-- Кнопка "Назад" для возврата в профиль -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/backButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/background"
+        android:onClick="goBack"
+        android:text="Назад"
+        android:textColor="@color/secondary"
+        app:icon="@drawable/arrow_back"
+        app:iconGravity="textStart"
+        app:iconPadding="8dp"
+        app:iconTint="@color/secondary" />
+
+    <!-- Заголовок -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Бросок 1к20 + бонус мастерства на запоминание пароля..."
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent_secondary"
+        android:fontFamily="@font/cormorant_infant_wght"
+        android:layout_marginBottom="32dp"
+        android:layout_marginTop="32dp"/>
+
+    <!-- Поле ввода Email с обводкой (стиль OutlinedBoxStyle) -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/OutlinedBoxStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress"
+            android:textColor="@color/primary"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Поле ввода пароля с кнопкой показа/скрытия -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/OutlinedBoxStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Пароль"
+        app:endIconMode="password_toggle">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword"
+            android:textColor="@color/primary"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Кнопка "Войти" (авторизация) -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Войти"
+        android:backgroundTint="@color/primary"
+        android:textColor="@android:color/white" />
+
+    <!-- Кнопка регистрации нового аккаунта -->
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Зарегистрироваться"
+        android:backgroundTint="@color/secondary"
+        android:textColor="@color/black_white" />
+
+</LinearLayout>

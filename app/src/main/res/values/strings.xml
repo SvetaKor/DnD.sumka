@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DnDsumka</string>
+    <string name="header"><![CDATA[D&D.sumka]]></string>
+    <string name="character_button">+</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

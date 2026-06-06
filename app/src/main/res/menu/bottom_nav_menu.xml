@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_characters"
+        android:title="Персонажи"
+        android:icon="@drawable/default_portrait" />
+    <item
+        android:id="@+id/navigation_handbook"
+        android:title="Справочник"
+        android:icon="@drawable/handbook" />
+</menu>

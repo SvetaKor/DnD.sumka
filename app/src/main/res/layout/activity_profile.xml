@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Экран профиля: отображение/редактирование данных, список персонажей -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Верхняя панель с заголовком и профилем -->
+    <LinearLayout
+        android:id="@+id/topNavBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="24dp"
+        android:padding="16dp">
+
+        <!-- Заголовок "Профиль" -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="Профиль"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/accent_secondary"
+            android:gravity="center"
+            android:fontFamily="@font/cormorant_infant_wght" />
+
+        <!-- Кнопка профиля -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/avatarImageView"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/generic_avatar"
+            android:contentDescription="Аватар"
+            android:layout_marginStart="8dp"
+            app:shapeAppearanceOverlay="@style/circleImageView"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop" />
+    </LinearLayout>
+
+    <!-- Прокручиваемая область с настройками и списком персонажей -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Поле "Имя пользователя" (редактируется только авторизованными) -->
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/OutlinedBoxStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Имя пользователя"
+                app:endIconMode="clear_text">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapWords"
+                    android:textColor="@color/primary"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Поле "Email" (редактируется, но с подтверждением пароля) -->
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/OutlinedBoxStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Email"
+                app:endIconMode="clear_text">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textEmailAddress"
+                    android:textColor="@color/primary"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Кнопка сохранения изменений (активна только для авторизованных) -->
+            <Button
+                android:id="@+id/saveProfileButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Сохранить изменения"
+                android:backgroundTint="@color/primary"
+                android:textColor="@android:color/white" />
+
+            <!-- Кнопка смены пароля (видна только авторизованным) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnChangePassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Сменить пароль"
+                android:backgroundTint="@color/primary"
+                android:textColor="@android:color/white" />
+
+            <!-- Кнопка выхода из аккаунта (скрыта для гостей) -->
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Выйти"
+                android:backgroundTint="#D32F2F"
+                android:textColor="@android:color/white"
+                android:visibility="gone" />
+
+            <!-- Кнопка удаления аккаунта (скрыта для гостей) -->
+            <Button
+                android:id="@+id/btnDeleteAccount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Удалить аккаунт"
+                android:backgroundTint="#8C0404"
+                android:textColor="@android:color/white"
+                android:visibility="gone" />
+
+            <!-- Раздел "Мои персонажи" с возможностью свернуть/развернуть -->
+            <LinearLayout
+                android:id="@+id/charactersHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground">
+
+                <!-- Иконка-индикатор состояния -->
+                <ImageView
+                    android:id="@+id/expandCollapseIcon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:contentDescription="Раскрыть/свернуть"
+                    android:src="@drawable/arrow_drop_down"
+                    android:tint="@color/primary" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_gravity="center"
+                    android:text="Мои персонажи"
+                    android:fontFamily="@font/cormorant_wght"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/accent_secondary" />
+            </LinearLayout>
+
+            <!-- Контейнер для динамического списка персонажей -->
+            <LinearLayout
+                android:id="@+id/charactersContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="8dp">
+                <!-- Сюда программно добавляются карточки персонажей -->
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Нижняя навигация -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        style="@style/BottomNavNoTint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background"
+        android:padding="0dp"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemBackground="@null"
+        app:itemRippleColor="@android:color/transparent"
+        app:itemIconTint="@null"
+        app:itemTextColor="@color/secondary" />
+</LinearLayout>

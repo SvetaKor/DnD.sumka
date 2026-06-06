@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_white">#FFFFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Светлая тема -->
+    <color name="background">#E7E8FF</color>
+    <color name="primary">#5F64C0</color>
+    <color name="secondary">#453064</color>
+    <color name="accent">#91E4A6</color>
+    <color name="accent_secondary">#449187</color>
+</resources>

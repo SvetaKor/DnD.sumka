@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="circleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="BottomNavNoTint" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemIconTint">@color/transparent</item>
+        <item name="itemBackground">@color/transparent</item>
+        <item name="itemRippleColor">@color/transparent</item>
+        <item name="itemActiveIndicatorStyle">@null</item>
+    </style>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "682668764228",
+    "project_id": "dndsumkaproject",
+    "storage_bucket": "dndsumkaproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682668764228:android:a28c68e00725745ba3e011",
+        "android_client_info": {
+          "package_name": "com.example.dndsumka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkXInK0WRA_Ic98vDLsiis3fDZ5hIheQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DnDsumka" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Основной цвет приложения (будет использоваться для полей ввода в фокусе) -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnPrimary">@android:color/white</item> <!-- текст на primary -->
+
+        <!-- Цвет фона для полей ввода -->
+        <item name="colorSurface">@color/background</item>
+        <item name="colorOnSurface">@color/primary</item> <!-- основной текст на поверхности -->
+
+        <!-- Для TextInputLayout (обводка и иконки) -->
+        <item name="colorControlNormal">@color/primary</item>
+        <item name="colorControlActivated">@color/primary</item>
+
+        <!-- Логотип -->
+        <item name="appLogo">@drawable/logo_dark</item>
+    </style>
+
+    <style name="OutlinedBoxStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary</item>   <!-- primary уже тёмный -->
+        <item name="hintTextColor">@color/primary</item>
+        <item name="android:textColorHint">@color/primary</item>
+        <item name="editTextColor">@android:color/white</item>
+        <item name="android:textColor">@color/secondary</item>
+    </style>
+
+    <style name="FilledBoxStyle" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">@color/primary</item>
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@android:color/white</item>
+        <item name="android:textColorHint">@android:color/white</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <style name="Theme.DnDsumka" parent="Base.Theme.DnDsumka" />
+</resources>
